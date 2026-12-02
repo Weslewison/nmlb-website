@@ -38,10 +38,10 @@ img { max-width: 100%; height: auto; }
 .site-header { background: #fff; border-bottom: 2px solid var(--gold); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand > img { width: 52px; height: auto; }
+.brand > img { width: 60px; height: auto; }
 .brand .brand-url { display: block; width: 210px; height: auto; margin-bottom: 4px; }
-.brand-name { display: block; color: var(--gold); font-family: "Lora", Georgia, serif; font-size: 0.95rem; letter-spacing: 0.08em; }
-@media (min-width: 720px) { .brand .brand-url { width: 260px; } .brand > img { width: 64px; } }
+.brand-name { display: block; color: var(--gold); font-family: "Lora", Georgia, serif; font-weight: 600; font-size: 21.4px; letter-spacing: 0.02em; white-space: nowrap; line-height: 1.1; }
+@media (min-width: 720px) { .brand .brand-url { width: 260px; } .brand > img { width: 72px; } .brand-name { font-size: 26.5px; } }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 20px; }
 nav a { color: var(--teal); text-decoration: none; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; }
 nav a:hover, nav a[aria-current="page"] { color: var(--gold); }
@@ -92,3 +92,14 @@ main p { max-width: 760px; margin-left: auto; margin-right: auto; }
 .site-footer { background: #fff; border-top: 2px solid var(--gold); color: var(--teal); padding: 24px 0; font-size: 0.9rem; text-align: center; }
 .site-footer a { color: var(--teal); }
 .footer-wordmark { width: 160px; height: auto; }
+
+/* Added: subline, centered button row, full covenant */
+.hero .subline { color: var(--teal); font-style: italic; font-size: 1.1rem; margin: 0; }
+.center { text-align: center; }
+.covenant { max-width: 760px; margin: 0 auto; padding-top: 12px; }
+.covenant h3 { margin: 1.6em 0 0.4em; font-size: 1.25rem; }
+.covenant h3::after { content: ""; display: block; width: 40px; height: 2px; background: var(--gold); margin-top: 8px; }
+.covenant > p { margin-left: 0; }
+.covenant ul { padding-left: 1.2em; margin: 0.4em 0 0; }
+.covenant li { margin-bottom: 10px; }
+.covenant li::marker { color: var(--gold); }
