@@ -39,7 +39,8 @@ img { max-width: 100%; height: auto; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--cream); }
 .brand img { width: 40px; height: auto; }
 .brand-name { color: var(--cream); font-size: 1.4rem; display: block; }
-.brand-url { color: var(--tan); font-size: 0.85rem; display: block; letter-spacing: 0.08em; }
+.brand .brand-url { display: block; width: 120px; height: auto; margin-top: 4px; }
+.footer-wordmark { width: 160px; height: auto; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
 nav a { color: var(--cream); text-decoration: none; font-weight: 600; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.06em; }
 nav a:hover, nav a[aria-current="page"] { color: var(--tan); }
