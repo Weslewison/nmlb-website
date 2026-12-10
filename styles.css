@@ -177,3 +177,4 @@ img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
 .sitemap-cols a { color: var(--teal); font-weight: 700; text-decoration: none; }
 .sitemap-cols a:hover { text-decoration: underline; color: var(--gold); }
 @media (min-width: 760px) { .cbts-card { grid-template-columns: 320px 1fr; } .cbts-links { grid-column: 1 / -1; } }
+.lead-in { font-family: "Lora", Georgia, serif; font-size: 1.2rem; color: var(--teal); }
