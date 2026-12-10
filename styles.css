@@ -195,4 +195,5 @@ img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
   .contact-form .btn { width: 100%; min-height: 48px; }
   .contact-form input, .contact-form textarea { font-size: 16px; }
   .lead-in { font-size: 1.1rem; }
+  .well-line { font-size: 1.15rem; letter-spacing: 0.02em; text-wrap: balance; }
 }
