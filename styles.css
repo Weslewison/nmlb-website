@@ -178,3 +178,21 @@ img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
 .sitemap-cols a:hover { text-decoration: underline; color: var(--gold); }
 @media (min-width: 760px) { .cbts-card { grid-template-columns: 320px 1fr; } .cbts-links { grid-column: 1 / -1; } }
 .lead-in { font-family: "Lora", Georgia, serif; font-size: 1.2rem; color: var(--teal); }
+
+/* ---------- Phones (desktop untouched) ---------- */
+.cal-more-wrap { display: none; }
+@media (max-width: 600px) {
+  .cal .cal-month:nth-child(n+4) { display: none; }
+  .cal.cal-open .cal-month:nth-child(n+4) { display: block; }
+  .cal-more-wrap { display: block; text-align: center; margin: 14px 0 0; }
+  .cal-more { min-height: 44px; border: 0; cursor: pointer; font: inherit; }
+  .meet-head { margin: 0 16px; }
+  .meet-head { display: block; }
+  .meet-head .stamp { width: fit-content; margin: 14px auto 4px; }
+  .chapter.meet, .cbts-card, .book { padding: 16px; }
+  .book img { width: 160px; }
+  .sitemap-cols { grid-template-columns: 1fr 1fr; }
+  .contact-form .btn { width: 100%; min-height: 48px; }
+  .contact-form input, .contact-form textarea { font-size: 16px; }
+  .lead-in { font-size: 1.1rem; }
+}
