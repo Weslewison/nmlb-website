@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261210">
+<link rel="stylesheet" href="styles.css?v=20261210b">
 </head>
 <body>
 <header class="site-header">
@@ -135,6 +135,12 @@
       if(d<t){li.remove();}else if(!first){first=li;li.classList.add('next');}});
     document.querySelectorAll('.cal-month').forEach(function(m){if(!m.querySelector('li'))m.remove();});
     if(first){var q=first.dataset.date.split('-');var nd=new Date(+q[0],q[1]-1,+q[2]);document.getElementById('next-day').textContent=nd.toLocaleDateString('en-US',{weekday:'long'});document.getElementById('next-date').textContent=nd.toLocaleDateString('en-US',{month:'long',day:'numeric'});}})();
+    </script>
+
+    <p class="cal-more-wrap"><button type="button" class="btn cal-more" id="cal-more" aria-expanded="false">Show all meeting dates</button></p>
+    <script>
+    (function(){var b=document.getElementById('cal-more');var c=document.querySelector('.cal');
+    b.addEventListener('click',function(){var o=c.classList.toggle('cal-open');b.setAttribute('aria-expanded',o);b.textContent=o?'Show fewer dates':'Show all meeting dates';});})();
     </script>
 
     <h2>Upcoming Events</h2>
