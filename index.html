@@ -46,11 +46,23 @@
   </div>
   <div class="wrap">
     <h2>Men&rsquo;s Power Hour</h2>
-    <p class="center guests">Guests encouraged</p>
-    <p class="center next-meeting">Next meeting: <strong id="next-meeting">Tuesday, December 15, 2026</strong>, 6:00 to 7:30 PM</p>
+    <div class="meet-card">
+    <div class="meet-head">
+      <div>
+        <p class="meet-title">Men&rsquo;s Power Hour meets here</p>
+        <p class="meet-guests">Guests encouraged</p>
+      </div>
+      <div class="stamp" aria-live="polite">
+        <span class="stamp-label">Next Meeting</span>
+        <span class="stamp-day" id="next-day">Tuesday</span>
+        <span class="stamp-date" id="next-date">December 15</span>
+        <span class="stamp-time">6:00 to 7:30 PM</span>
+      </div>
+    </div>
     <div class="chapter meet">
       <img src="images/snug-harbour-clubhouse.jpg" alt="Clubhouse of Snug Harbour Condominium">
       <div>
+        <p class="meet-where">Location</p>
         <h3>Clubhouse of Snug Harbour Condominium</h3>
         <p>425 150th Ave<br>Madeira Beach, FL 33708</p>
         <p><strong>1st and 3rd Tuesday of every month<br>6:00 to 7:30 PM</strong></p>
@@ -60,6 +72,7 @@
         </div>
       </div>
       <img class="meet-map" src="images/meeting-map.jpg" alt="Map showing Snug Harbour Condominium and Church By The Sea in Madeira Beach">
+    </div>
     </div>
 
     <h2>Calendar</h2>
@@ -121,7 +134,7 @@
     document.querySelectorAll('.cal li[data-date]').forEach(function(li){var p=li.dataset.date.split('-');var d=new Date(+p[0],p[1]-1,+p[2]);
       if(d<t){li.remove();}else if(!first){first=li;li.classList.add('next');}});
     document.querySelectorAll('.cal-month').forEach(function(m){if(!m.querySelector('li'))m.remove();});
-    if(first){document.getElementById('next-meeting').textContent=first.firstChild.textContent.trim().replace(/$/,'')+', '+first.dataset.date.slice(0,4);}})();
+    if(first){var q=first.dataset.date.split('-');var nd=new Date(+q[0],q[1]-1,+q[2]);document.getElementById('next-day').textContent=nd.toLocaleDateString('en-US',{weekday:'long'});document.getElementById('next-date').textContent=nd.toLocaleDateString('en-US',{month:'long',day:'numeric'});}})();
     </script>
 
     <h2>Upcoming Events</h2>
