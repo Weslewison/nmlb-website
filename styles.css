@@ -127,3 +127,10 @@ main p { max-width: 760px; margin-left: auto; margin-right: auto; }
 .cal-month li span { display: block; color: var(--muted); font-size: 0.85rem; }
 .cal-month li.next { color: var(--gold); font-weight: 700; }
 img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
+
+/* Resources: book */
+.book { display: grid; grid-template-columns: 1fr; gap: 20px; background: #fff; border: 1.5px solid var(--teal); padding: 20px; align-items: start; }
+.book img { width: 200px; max-width: 100%; height: auto; box-shadow: 0 4px 14px rgba(14,42,53,0.18); justify-self: center; }
+@media (min-width: 720px) { .book { grid-template-columns: 200px 1fr; } }
+.book h3 { margin: 0 0 4px; }
+.book .byline { margin: 0 0 12px; color: var(--gold); font-weight: 700; }
