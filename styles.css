@@ -134,3 +134,8 @@ img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
 @media (min-width: 720px) { .book { grid-template-columns: 200px 1fr; } }
 .book h3 { margin: 0 0 4px; }
 .book .byline { margin: 0 0 12px; color: var(--gold); font-weight: 700; }
+
+/* Resources: CBTS sitemap */
+.sitemap-title { margin-top: 18px; font-size: 1.05rem; }
+.sitemap { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px 16px; }
+.sitemap a { font-weight: 700; }
