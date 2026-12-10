@@ -45,27 +45,34 @@
     </div>
   </div>
   <div class="wrap">
-    <h2>Church By The Sea</h2>
-    <div class="chapter">
-      <img src="images/cbts-church.jpg" alt="Church By The Sea, Madeira Beach">
+    <h2>Men&rsquo;s Power Hour</h2>
+    <div class="meet-card">
+    <div class="meet-head">
       <div>
-        <h3>Church By The Sea</h3>
-        <p>495 137th Ave Circle<br>Madeira Beach, FL 33708</p>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=495+137th+Ave+Circle+Madeira+Beach+FL+33708">Get directions</a></p>
+        <p class="meet-title">Men&rsquo;s Power Hour meets here</p>
+        <p class="meet-guests">Guests encouraged</p>
+      </div>
+      <div class="stamp" aria-live="polite">
+        <span class="stamp-label">Next Meeting</span>
+        <span class="stamp-day" id="next-day">Tuesday</span>
+        <span class="stamp-date" id="next-date">December 15</span>
+        <span class="stamp-time">6:00 to 7:30 PM</span>
       </div>
     </div>
-
-    <h2>Men&rsquo;s Power Hour</h2>
-    <p class="center guests">Guests encouraged</p>
-    <p class="center next-meeting">Next meeting: <strong id="next-meeting">Tuesday, December 15, 2026</strong>, 6:00 to 7:30 PM</p>
-    <div class="chapter">
+    <div class="chapter meet">
       <img src="images/snug-harbour-clubhouse.jpg" alt="Clubhouse of Snug Harbour Condominium">
       <div>
+        <p class="meet-where">Location</p>
         <h3>Clubhouse of Snug Harbour Condominium</h3>
         <p>425 150th Ave<br>Madeira Beach, FL 33708</p>
         <p><strong>1st and 3rd Tuesday of every month<br>6:00 to 7:30 PM</strong></p>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=425+150th+Ave+Madeira+Beach+FL+33708">Get directions</a></p>
+        <div class="map-btns">
+          <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&amp;query=425+150th+Ave+Madeira+Beach+FL+33708" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>Open in Maps</a>
+          <a class="maps-round" href="https://www.google.com/maps/dir/?api=1&amp;destination=425+150th+Ave+Madeira+Beach+FL+33708" target="_blank" rel="noopener" aria-label="Directions" title="Directions"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21.71 11.29l-9-9a1 1 0 0 0-1.42 0l-9 9a1 1 0 0 0 0 1.42l9 9a1 1 0 0 0 1.42 0l9-9a1 1 0 0 0 0-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg></a>
+        </div>
       </div>
+      <img class="meet-map" src="images/meeting-map.jpg" alt="Map showing Snug Harbour Condominium and Church By The Sea in Madeira Beach">
+    </div>
     </div>
 
     <h2>Calendar</h2>
@@ -127,25 +134,44 @@
     document.querySelectorAll('.cal li[data-date]').forEach(function(li){var p=li.dataset.date.split('-');var d=new Date(+p[0],p[1]-1,+p[2]);
       if(d<t){li.remove();}else if(!first){first=li;li.classList.add('next');}});
     document.querySelectorAll('.cal-month').forEach(function(m){if(!m.querySelector('li'))m.remove();});
-    if(first){document.getElementById('next-meeting').textContent=first.firstChild.textContent.trim().replace(/$/,'')+', '+first.dataset.date.slice(0,4);}})();
+    if(first){var q=first.dataset.date.split('-');var nd=new Date(+q[0],q[1]-1,+q[2]);document.getElementById('next-day').textContent=nd.toLocaleDateString('en-US',{weekday:'long'});document.getElementById('next-date').textContent=nd.toLocaleDateString('en-US',{month:'long',day:'numeric'});}})();
     </script>
 
     <h2>Upcoming Events</h2>
     <p class="center">Community projects and fellowship events will be listed here.</p>
 
-    <h2>Map</h2>
-    <p class="center"><img class="aerial" src="images/meeting-map.jpg" alt="Aerial map showing Snug Harbour Condominium and Church By The Sea in Madeira Beach"></p>
-    <div class="map"><iframe title="Map to the Clubhouse of Snug Harbour Condominium" src="https://www.google.com/maps?q=425+150th+Ave+Madeira+Beach+FL+33708&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <h2>Contact NMLB Men&rsquo;s Group</h2>
+    <p class="center lead-in"><strong>No man was made to walk alone. If you&rsquo;re ready to grow in faith alongside other men, send us a note and we&rsquo;ll save you a seat at the table.</strong></p>
+    <p class="center"><a class="btn" href="contact.html">Send us a message</a></p>
 
-    <h2>Contact Us</h2>
-    <p class="center"><a class="btn" href="mailto:hello@nmlb.church?subject=NMLB%20at%20Church%20By%20The%20Sea">hello@nmlb.church</a></p>
+    <h2>Learn More about Church By The Sea</h2>
+    <div class="cbts-card">
+      <img src="images/cbts-church.jpg" alt="Church By The Sea, Madeira Beach">
+      <div class="cbts-info">
+        <p class="meet-where">Our church</p>
+        <h3>Church By The Sea</h3>
+        <p>495 137th Ave Circle<br>Madeira Beach, FL 33708</p>
+        <div class="map-btns">
+          <a class="maps-pill" href="https://www.google.com/maps/search/?api=1&amp;query=495+137th+Ave+Circle+Madeira+Beach+FL+33708" target="_blank" rel="noopener">Open in Maps</a>
+          <a class="maps-round" href="https://www.google.com/maps/dir/?api=1&amp;destination=495+137th+Ave+Circle+Madeira+Beach+FL+33708" target="_blank" rel="noopener" aria-label="Directions" title="Directions"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21.71 11.29l-9-9a1 1 0 0 0-1.42 0l-9 9a1 1 0 0 0 0 1.42l9 9a1 1 0 0 0 1.42 0l9-9a1 1 0 0 0 0-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="cbts-links">
+        <p class="sitemap-title">On the church website</p>
+        <div class="sitemap-cols">
+          <div><p class="sm-label">Visit</p><ul><li><a href="https://www.churchbythesea.com/" target="_blank" rel="noopener">Home</a></li><li><a href="https://www.churchbythesea.com/about-us" target="_blank" rel="noopener">About Us</a></li><li><a href="https://www.churchbythesea.com/staff-leaders" target="_blank" rel="noopener">Staff &amp; Leaders</a></li><li><a href="https://www.churchbythesea.com/calendar" target="_blank" rel="noopener">Calendar</a></li></ul></div>
+          <div><p class="sm-label">Grow</p><ul><li><a href="https://www.churchbythesea.com/media" target="_blank" rel="noopener">Sermons</a></li><li><a href="https://www.churchbythesea.com/groups" target="_blank" rel="noopener">Groups / Bible Studies</a></li><li><a href="https://www.churchbythesea.com/kids" target="_blank" rel="noopener">Kid&rsquo;s Ministry</a></li><li><a href="https://www.churchbythesea.com/teens" target="_blank" rel="noopener">Youth Ministry</a></li></ul></div>
+          <div><p class="sm-label">Connect</p><ul><li><a href="https://churchbythesea.churchcenter.com/giving/to/self-insured-fund" target="_blank" rel="noopener">Give</a></li><li><a href="https://www.facebook.com/ChurchByTheSeaFL/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/churchbytheseafl/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/channel/UC8WaCbZfyOCLRxZ1KdEcdyg" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+        </div>
+      </div>
+    </div>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <p><strong>No Man Left Behind (NMLB)</strong> &middot; Men&rsquo;s Leadership Team of Church By The Sea, Madeira Beach, Florida.</p>
-    <p><a href="mailto:hello@nmlb.church">hello@nmlb.church</a></p>
+    <p><a href="contact.html">Send us a message</a></p>
     <p><img class="footer-wordmark" src="images/wordmark-g.png" alt="NMLB.Church"></p>
   </div>
 </footer>

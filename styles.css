@@ -127,3 +127,54 @@ main p { max-width: 760px; margin-left: auto; margin-right: auto; }
 .cal-month li span { display: block; color: var(--muted); font-size: 0.85rem; }
 .cal-month li.next { color: var(--gold); font-weight: 700; }
 img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
+
+/* Resources: book */
+.book { display: grid; grid-template-columns: 1fr; gap: 20px; background: #fff; border: 1.5px solid var(--teal); padding: 20px; align-items: start; }
+.book img { width: 200px; max-width: 100%; height: auto; box-shadow: 0 4px 14px rgba(14,42,53,0.18); justify-self: center; }
+@media (min-width: 720px) { .book { grid-template-columns: 200px 1fr; } }
+.book h3 { margin: 0 0 4px; }
+.book .byline { margin: 0 0 12px; color: var(--gold); font-weight: 700; }
+
+/* Resources: CBTS sitemap */
+.sitemap-title { margin-top: 18px; font-size: 1.05rem; }
+.sitemap { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px 16px; }
+.sitemap a { font-weight: 700; }
+
+/* Meeting box: photo, details, map */
+@media (min-width: 960px) { .chapter.meet { grid-template-columns: 280px 1fr 320px; } }
+.chapter.meet .meet-map { width: 100%; height: auto; }
+.map-btns { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.maps-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--teal); color: #fff !important; text-decoration: none !important; font-weight: 700; padding: 10px 18px; border-radius: 999px; min-height: 44px; }
+.maps-pill:hover { background: var(--gold); }
+.maps-round { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gold-soft); color: var(--teal) !important; }
+.maps-round:hover { background: var(--gold); color: #fff !important; }
+
+/* Meeting card: header band + Next Meeting stamp */
+.meet-card { border: 1.5px solid var(--teal); background: #fff; margin: 18px 0; }
+.meet-card .chapter.meet { border: 0; }
+.meet-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: #fff; color: var(--teal); padding: 20px 22px 18px; border-bottom: 2px solid var(--gold); margin: 0 20px; padding-left: 0; padding-right: 0; }
+.meet-title { margin: 0; line-height: 1.15; font-family: "Lora", Georgia, serif; font-size: clamp(1.7rem, 4.5vw, 2.4rem); font-weight: 700; color: var(--teal); }
+.meet-guests { margin: 4px 0 0; font-family: "Lora", Georgia, serif; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; }
+.stamp { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fff; color: var(--teal); border: 3px double var(--gold); padding: 8px 18px; transform: rotate(-3deg); line-height: 1.15; min-width: 170px; }
+.stamp-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); }
+.stamp-day { font-family: "Lora", Georgia, serif; font-weight: 700; font-size: 1rem; }
+.stamp-date { font-family: "Lora", Georgia, serif; font-weight: 700; font-size: 1.45rem; }
+.stamp-time { font-size: 0.85rem; }
+.meet-where { margin: 0 0 2px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); }
+@media (prefers-reduced-motion: reduce) { .stamp { transform: none; } }
+
+/* Learn More about CBTS card */
+.cbts-card { display: grid; grid-template-columns: 1fr; gap: 20px 28px; background: #fff; border: 1.5px solid var(--teal); padding: 22px; margin: 18px 0; }
+.cbts-card > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.cbts-info h3 { margin: 0 0 8px; }
+.cbts-info p { margin: 0 0 8px; }
+.cbts-links { border-top: 2px solid var(--gold); padding-top: 16px; }
+.cbts-links .sitemap-title { margin: 0 0 10px; font-family: "Lora", Georgia, serif; font-weight: 700; color: var(--teal); font-size: 1.1rem; }
+.sitemap-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 24px; }
+.sm-label { margin: 0 0 6px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); }
+.sitemap-cols ul { list-style: none; margin: 0; padding: 0; }
+.sitemap-cols li { margin: 0 0 6px; }
+.sitemap-cols a { color: var(--teal); font-weight: 700; text-decoration: none; }
+.sitemap-cols a:hover { text-decoration: underline; color: var(--gold); }
+@media (min-width: 760px) { .cbts-card { grid-template-columns: 320px 1fr; } .cbts-links { grid-column: 1 / -1; } }
+.lead-in { font-family: "Lora", Georgia, serif; font-size: 1.2rem; color: var(--teal); }
