@@ -152,10 +152,10 @@ img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
 /* Meeting card: header band + Next Meeting stamp */
 .meet-card { border: 1.5px solid var(--teal); background: #fff; margin: 18px 0; }
 .meet-card .chapter.meet { border: 0; }
-.meet-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: var(--teal); color: #fff; padding: 18px 22px; }
-.meet-title { margin: 0; line-height: 1.2; font-family: "Lora", Georgia, serif; font-size: 1.5rem; font-weight: 700; color: #fff; }
-.meet-guests { margin: 4px 0 0; font-family: "Lora", Georgia, serif; font-weight: 700; color: var(--gold-soft); text-transform: uppercase; letter-spacing: 0.08em; }
-.stamp { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fff; color: var(--teal); border: 3px double var(--gold); outline: 2px solid #fff; padding: 8px 18px; transform: rotate(-3deg); line-height: 1.15; min-width: 170px; }
+.meet-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: #fff; color: var(--teal); padding: 20px 22px 18px; border-bottom: 2px solid var(--gold); margin: 0 20px; padding-left: 0; padding-right: 0; }
+.meet-title { margin: 0; line-height: 1.15; font-family: "Lora", Georgia, serif; font-size: clamp(1.7rem, 4.5vw, 2.4rem); font-weight: 700; color: var(--teal); }
+.meet-guests { margin: 4px 0 0; font-family: "Lora", Georgia, serif; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; }
+.stamp { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fff; color: var(--teal); border: 3px double var(--gold); padding: 8px 18px; transform: rotate(-3deg); line-height: 1.15; min-width: 170px; }
 .stamp-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); }
 .stamp-day { font-family: "Lora", Georgia, serif; font-weight: 700; font-size: 1rem; }
 .stamp-date { font-family: "Lora", Georgia, serif; font-weight: 700; font-size: 1.45rem; }
