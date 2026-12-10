@@ -139,3 +139,12 @@ img.aerial { width: 100%; max-width: 560px; border: 1.5px solid var(--teal); }
 .sitemap-title { margin-top: 18px; font-size: 1.05rem; }
 .sitemap { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px 16px; }
 .sitemap a { font-weight: 700; }
+
+/* Meeting box: photo, details, map */
+@media (min-width: 960px) { .chapter.meet { grid-template-columns: 280px 1fr 320px; } }
+.chapter.meet .meet-map { width: 100%; height: auto; }
+.map-btns { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.maps-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--teal); color: #fff !important; text-decoration: none !important; font-weight: 700; padding: 10px 18px; border-radius: 999px; min-height: 44px; }
+.maps-pill:hover { background: var(--gold); }
+.maps-round { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gold-soft); color: var(--teal) !important; }
+.maps-round:hover { background: var(--gold); color: #fff !important; }
